@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+# Sitemap: https://almas-dental.webxmed.ma/sitemap.xml
